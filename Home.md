@@ -1,1 +1,1 @@
-Welcome to the hotel-booking wiki!
+- [Cài đặt môi trường](https://github.com/PHPIntership/hotel-booking/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-m%C3%B4i-tr%C6%B0%E1%BB%9Dng) 
